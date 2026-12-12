@@ -1,0 +1,8 @@
+{
+  "DFIntTaskSchedulerTargetFps": "240",
+  "FFlagDebugGraphicsPreferD3D11": "True",
+  "FFlagDebugGraphicsPreferVulkan": "False",
+  "FIntRenderShadowIntensity": "0",
+  "FFlagDisablePostFx": "True",
+  "DFIntTextureQualityOverride": "3"
+}
